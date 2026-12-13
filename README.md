@@ -8,7 +8,7 @@
 
 Ulnar Collateral Ligament (UCL) injuries are a major concern in baseball, particularly among pitchers, and severe cases may require Tommy John Surgery (TJS). Identifying patterns associated with injury risk is a potential application of data-driven sports analytics.
 
-This project investigates whether pitching data from Major League Baseball (MLB) and Triple-A (AAA) can be used to predict UCL injury risk using a Vision Transformer (ViT). Building upon the approach presented by Kang et al. (2025), the project incorporates more recent MLB data, adds AAA data, and evaluates how the observation window affects injury prediction performance.
+This project investigates whether pitching data from Major League Baseball (MLB) and Triple-A (AAA) can be used to predict UCL injury risk using a Vision Transformer (ViT). Building upon the approach presented by Kang et al. (2025), the project incorporates more recent MLB data, adds AAA data, and evaluates how different observation windows affect injury prediction performance.
 
 The research compares five temporal windows — **20, 40, 60, 80, and 100 days** — to examine how the amount of available pre-injury data influences model performance.
 
