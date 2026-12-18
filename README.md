@@ -4,6 +4,9 @@
 
 **A machine learning research project exploring Ulnar Collateral Ligament (UCL) injury risk in professional baseball pitchers using Statcast data, a Vision Transformer (ViT), and temporal sensitivity analysis.**
 
+## Dashboard Demo
+https://injuryriskdashboard.streamlit.app/
+
 ## Overview
 
 Ulnar Collateral Ligament (UCL) injuries are a major concern in baseball, particularly among pitchers, and severe cases may require Tommy John Surgery (TJS). Identifying patterns associated with injury risk is a potential application of data-driven sports analytics.
